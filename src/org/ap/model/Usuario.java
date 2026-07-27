@@ -1,9 +1,9 @@
 package org.ap.model;
 
-// POJO: Nombre, atributos de clase, constructores, metodos(get y set) otros...
-//encapsulacion, herencia, polimorfismo, abtracción
+//POJO: Nombre, atributos de clase, constructores, metodos(get y set) otros...
+//encapssulación, herencia, polimorfismo, abstractión
 public class Usuario {
-    //id, nombre, rol
+    //id,nombre, rol
     private int id;
     private String username;
     private String rol;
@@ -42,4 +42,5 @@ public class Usuario {
     }
     
     
+           
 }

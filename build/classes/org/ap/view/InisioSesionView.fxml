@@ -50,7 +50,7 @@
             </Label>
          </children>
       </AnchorPane>
-      <Button fx:id="btnInicarSecion" layoutX="229.0" layoutY="261.0" mnemonicParsing="false" onAction="#eventoInicioSecion" prefHeight="25.0" prefWidth="143.0" text="INICIAR" />
-      <Label fx:id="lblMensaje" layoutX="278.0" layoutY="296.0" onDragDetected="#eventoInicioSecion" text="Mensaje" textFill="#e10000" />
+      <Button fx:id="btnInicarSecion" layoutX="229.0" layoutY="261.0" mnemonicParsing="false" onAction="#eventoInisioSesion" prefHeight="25.0" prefWidth="143.0" text="INICIAR" />
+      <Label fx:id="lblMensaje" layoutX="278.0" layoutY="296.0" onDragDetected="#eventoInisioSesion" text="Mensaje" textFill="#e10000" />
    </children>
 </AnchorPane>

@@ -1,21 +1,18 @@
 package org.ap.util;
 
-import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;
 
+//hasear nustra clave as SHA256
 public class SecurityUtil {
-    private SecurityUtil() {
-    }
-
-    public static String hashSHA256(String password) {
-
+    
+    public static String hashSHA256(String password){
         try {
-
             MessageDigest digest = MessageDigest.getInstance("SHA-256");
-            byte[] hash = digest.digest(password.getBytes(StandardCharsets.UTF_8));
-            StringBuilder hexString = new StringBuilder();
-            for (byte b : hash) {
+            byte[] encodedhash = digest.digest(password.getBytes(java.nio.charset.StandardCharsets.UTF_8));
+            
+            StringBuilder hexString = new StringBuilder(2 * encodedhash.length);
+            for (byte b : encodedhash) {
                 String hex = Integer.toHexString(0xff & b);
                 if (hex.length() == 1) {
                     hexString.append('0');
@@ -27,4 +24,5 @@ public class SecurityUtil {
             throw new RuntimeException("Error al encriptar la contraseña", e);
         }
     }
+    
 }
